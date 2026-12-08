@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Backend Python AI Engine
+backend/ai_engine/.venv/
+backend/ai_engine/__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Backend Rust Gateway
+backend/gateway/target/
+backend/gateway/Cargo.lock
+
+# Runtime local state & generated PDFs (keep seeded sample uploads)
+storage/state.json
+storage/artifacts/*.pdf
+storage/uploads/doc_*
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

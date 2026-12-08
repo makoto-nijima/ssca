@@ -1,0 +1,166 @@
+{
+  "singapore": [
+    {
+      "name": "Singapore Carbon Pricing Act (CPA) - NEA Carbon Tax",
+      "regulator": "National Environment Agency (NEA)",
+      "source_url": "https://www.nea.gov.sg/our-services/climate-change-energy-efficiency/climate-change/carbon-tax",
+      "effective_year": 2019,
+      "summary": "S$25/tCO2e (2024-2025) rising to S$45/tCO2e (2026-2027) for facilities emitting >= 25,000 tCO2e/year with ICC offset eligibility up to 5%.",
+      "fields": [
+        { "key": "nea_edma_verified_tco2e", "label": "NEA EDMA Verified Facility Emissions", "unit": "tCO2e", "required": true },
+        { "key": "sg_icc_offset_tco2e", "label": "International Carbon Credits (ICC) Offset", "unit": "tCO2e", "required": false }
+      ]
+    }
+  ],
+  "japan": [
+    {
+      "name": "Japan GX-ETS & Global Warming Countermeasures Tax",
+      "regulator": "Ministry of Economy, Trade and Industry (METI) / MoE",
+      "source_url": "https://gx-league.go.jp/",
+      "effective_year": 2023,
+      "summary": "GX-ETS emissions trading with J-Credit and JCM offsets plus Carbon Tax of JPY 289/tCO2 on fossil fuels.",
+      "fields": [
+        { "key": "gx_ets_verified_tco2e", "label": "GX-ETS Verified Emissions Report", "unit": "tCO2e", "required": true },
+        { "key": "j_credit_offset_tco2e", "label": "J-Credit / JCM Offset Certificates", "unit": "tCO2e", "required": false }
+      ]
+    }
+  ],
+  "south korea": [
+    {
+      "name": "Korea Emissions Trading Scheme (K-ETS)",
+      "regulator": "Ministry of Environment (MoE) / KRX",
+      "source_url": "https://ets.gir.go.kr/",
+      "effective_year": 2015,
+      "summary": "Mandatory national cap-and-trade system covering power, steel, cement, petrochemicals, and aviation via KAU/KCU allowances.",
+      "fields": [
+        { "key": "k_ets_kau_allocation", "label": "K-ETS KAU Allowance Allocation", "unit": "tCO2e", "required": true },
+        { "key": "k_ets_verified_tco2e", "label": "NGMS Verified Annual Emissions", "unit": "tCO2e", "required": true }
+      ]
+    }
+  ],
+  "malaysia": [
+    {
+      "name": "Malaysia Bursa Carbon Exchange (BCX) & National Carbon Policy",
+      "regulator": "Ministry of Natural Resources and Environmental Sustainability (NRES) / Bursa Malaysia",
+      "source_url": "https://bcx.bursamalaysia.com/",
+      "effective_year": 2022,
+      "summary": "Shariah-compliant carbon exchange (BCX) and planned carbon tax framework for iron, steel, and energy sectors.",
+      "fields": [
+        { "key": "my_bcx_credits_tco2e", "label": "Bursa Carbon Exchange (BCX) Carbon Units", "unit": "tCO2e", "required": false },
+        { "key": "my_facility_tco2e", "label": "Facility Verified Scope 1/2 Emissions", "unit": "tCO2e", "required": true }
+      ]
+    }
+  ],
+  "germany": [
+    {
+      "name": "EU ETS & German BEHG National Fuel Emissions Trading (nEHS)",
+      "regulator": "German Emissions Trading Authority (DEHSt) / European Commission",
+      "source_url": "https://www.dehst.de/",
+      "effective_year": 2021,
+      "summary": "EU ETS cap-and-trade for power and heavy industry plus BEHG fixed-price certificates for heating and transport fuels, linked to EU CBAM.",
+      "fields": [
+        { "key": "eu_ets_eua_cap", "label": "EU ETS EUA Allowance Cap", "unit": "tCO2e", "required": true },
+        { "key": "eu_cbam_embedded_tco2e", "label": "EU CBAM Embedded Emissions Declaration", "unit": "tCO2e", "required": true }
+      ]
+    }
+  ],
+  "european union": [
+    {
+      "name": "EU Emissions Trading System (EU ETS) & CBAM Regulation (EU) 2023/956",
+      "regulator": "European Commission (DG CLIMA)",
+      "source_url": "https://climate.ec.europa.eu/eu-action/eu-emissions-trading-system-eu-ets_en",
+      "effective_year": 2005,
+      "summary": "Mandatory cap-and-trade across power, cement, steel, pulp/paper, and chemicals with Carbon Border Adjustment Mechanism (CBAM) reporting.",
+      "fields": [
+        { "key": "eu_ets_eua_cap", "label": "EU ETS EUA Allocation", "unit": "tCO2e", "required": true },
+        { "key": "eu_cbam_embedded_tco2e", "label": "CBAM Embedded Emissions Report", "unit": "tCO2e", "required": true }
+      ]
+    }
+  ],
+  "united kingdom": [
+    {
+      "name": "UK Emissions Trading Scheme (UK ETS) & SECR",
+      "regulator": "UK ETS Authority / DESNZ",
+      "source_url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets",
+      "effective_year": 2021,
+      "summary": "Cap-and-trade scheme for UK energy-intensive industries and power generation using UKA allowances.",
+      "fields": [
+        { "key": "uk_ets_uka_cap", "label": "UK ETS UKA Cap Allocation", "unit": "tCO2e", "required": true }
+      ]
+    }
+  ],
+  "china": [
+    {
+      "name": "China National Carbon Emissions Trading System (China ETS) & CCER",
+      "regulator": "Ministry of Ecology and Environment (MEE)",
+      "source_url": "https://www.cneeex.com/",
+      "effective_year": 2021,
+      "summary": "World's largest intensity-based ETS covering power generation, expanding to cement, steel, and aluminum with CCER offset rules (up to 5%).",
+      "fields": [
+        { "key": "china_cea_allocation", "label": "China Emission Allowance (CEA) Quota", "unit": "tCO2e", "required": true },
+        { "key": "china_ccer_offset", "label": "CCER Offset Certificates", "unit": "tCO2e", "required": false }
+      ]
+    }
+  ],
+  "australia": [
+    {
+      "name": "Australia Safeguard Mechanism & NGER Act",
+      "regulator": "Clean Energy Regulator (CER)",
+      "source_url": "https://cer.gov.au/schemes/safeguard-mechanism",
+      "effective_year": 2023,
+      "summary": "Declining emissions baselines for facilities emitting >100,000 tCO2e/year with ACCU and SMC offset surrenders.",
+      "fields": [
+        { "key": "au_safeguard_baseline", "label": "Safeguard Mechanism Baseline", "unit": "tCO2e", "required": true },
+        { "key": "au_accu_credits", "label": "Australian Carbon Credit Units (ACCU)", "unit": "tCO2e", "required": false }
+      ]
+    }
+  ],
+  "united states": [
+    {
+      "name": "US EPA GHGRP (40 CFR Part 98) & California Cap-and-Trade (CARB)",
+      "regulator": "US EPA / California Air Resources Board (CARB)",
+      "source_url": "https://www.epa.gov/ghgreporting",
+      "effective_year": 2010,
+      "summary": "Federal mandatory GHG reporting for large industrial emitters (>= 25,000 tCO2e) plus state-level cap-and-trade compliance.",
+      "fields": [
+        { "key": "us_epa_ghgrp_tco2e", "label": "EPA GHGRP Verified Facility Emissions", "unit": "tCO2e", "required": true }
+      ]
+    }
+  ],
+  "canada": [
+    {
+      "name": "Canada Federal OBPS (Output-Based Pricing System) & Fuel Charge",
+      "regulator": "Environment and Climate Change Canada (ECCC)",
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/climate-change/pricing-pollution-how-it-will-work.html",
+      "effective_year": 2019,
+      "summary": "Industrial output-based carbon pricing benchmarked at CAD 80/tCO2e rising to CAD 170/tCO2e by 2030.",
+      "fields": [
+        { "key": "ca_obps_limit_tco2e", "label": "OBPS Emissions Limit", "unit": "tCO2e", "required": true }
+      ]
+    }
+  ],
+  "vietnam": [
+    {
+      "name": "Vietnam Decree 06/2022/ND-CP & National Carbon Market Pilot",
+      "regulator": "Ministry of Natural Resources and Environment (MONRE)",
+      "source_url": "https://dcc.gov.vn/",
+      "effective_year": 2022,
+      "summary": "Mandatory facility-level GHG inventory reporting for thermal power, steel, and cement ahead of domestic ETS launch.",
+      "fields": [
+        { "key": "vn_monre_inventory_tco2e", "label": "MONRE Biennial Facility GHG Inventory", "unit": "tCO2e", "required": true }
+      ]
+    }
+  ],
+  "thailand": [
+    {
+      "name": "Thailand T-VER & Draft Climate Change Act Carbon Tax",
+      "regulator": "Thailand Greenhouse Gas Management Organization (TGO)",
+      "source_url": "https://ghgreduction.tgo.or.th/",
+      "effective_year": 2024,
+      "summary": "T-VER carbon credit registry and excise carbon tax framework for fossil fuel consumption.",
+      "fields": [
+        { "key": "th_tver_credits_tco2e", "label": "T-VER Verified Carbon Credits", "unit": "tCO2e", "required": false }
+      ]
+    }
+  ]
+}

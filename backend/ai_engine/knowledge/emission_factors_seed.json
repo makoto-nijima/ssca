@@ -1,0 +1,88 @@
+{
+  "carbon_tax_idr_per_tco2e": 30000,
+  "idxcarbon_avg_price_idr_per_tco2e": 24500,
+  "coal_fuels": {
+    "sub_bituminous_coal": {
+      "default_ncv_gj_per_tonne": 18.9,
+      "ef_kg_co2_per_gj": 96.1,
+      "ef_tco2e_per_tonne": 1.8163,
+      "citation": "IPCC 2006 Vol. 2 & Kementerian ESDM APPLE-Gatrik Tier 2"
+    },
+    "bituminous_coal": {
+      "default_ncv_gj_per_tonne": 25.8,
+      "ef_kg_co2_per_gj": 94.6,
+      "ef_tco2e_per_tonne": 2.4407,
+      "citation": "IPCC 2006 Vol. 2 & Kementerian ESDM APPLE-Gatrik Tier 2"
+    },
+    "lignite_coal": {
+      "default_ncv_gj_per_tonne": 11.9,
+      "ef_kg_co2_per_gj": 101.0,
+      "ef_tco2e_per_tonne": 1.2019,
+      "citation": "IPCC 2006 Vol. 2 & Kementerian ESDM APPLE-Gatrik Tier 2"
+    },
+    "hsd_diesel_liter": {
+      "ef_kg_co2_per_liter": 2.68,
+      "citation": "Kementerian ESDM / IPCC 2006 Vol. 2 HSD Industrial"
+    },
+    "natural_gas_mmbtu": {
+      "ef_kg_co2_per_mmbtu": 56.1,
+      "citation": "Kementerian ESDM / IPCC 2006 Vol. 2 Natural Gas"
+    }
+  },
+  "indonesia_grid_tco2e_per_mwh": {
+    "ID_JAMALI": { "ef": 0.80, "citation": "Kementerian ESDM Ditjen Gatrik - Sistem Jawa-Madura-Bali" },
+    "ID_SUMATERA": { "ef": 0.74, "citation": "Kementerian ESDM Ditjen Gatrik - Sistem Sumatera" },
+    "ID_KALIMANTAN": { "ef": 1.02, "citation": "Kementerian ESDM Ditjen Gatrik - Sistem Kalimantan" },
+    "ID_SULAWESI": { "ef": 0.86, "citation": "Kementerian ESDM Ditjen Gatrik - Sistem Sulawesi" }
+  },
+  "sectors": {
+    "pltu_batu_bara": {
+      "tier": 1,
+      "name": "PLTU Batu Bara (Coal-Fired Power Plant)",
+      "unit": "MWh",
+      "cap_intensity_tco2e_per_unit": 0.911,
+      "regulation": "Kepmen ESDM No. 14.K/TL.04/MEM.L/2023 (100-400 MW Non-Mine-Mouth)",
+      "expected_coal_tonnes_per_mwh": 0.52
+    },
+    "industri_semen": {
+      "tier": 2,
+      "name": "Industri Semen (Cement Manufacturing)",
+      "unit": "tonnes_clinker",
+      "cap_intensity_tco2e_per_unit": 0.78,
+      "regulation": "UU HPP No. 7/2021 Tier 2 Expansion & Kemenperin SIINas",
+      "expected_coal_tonnes_per_unit": 0.14
+    },
+    "industri_baja_logam": {
+      "tier": 2,
+      "name": "Industri Baja dan Logam (Steel & Metals)",
+      "unit": "tonnes_steel",
+      "cap_intensity_tco2e_per_unit": 1.65,
+      "regulation": "UU HPP No. 7/2021 Tier 2 Expansion & Kemenperin SIINas",
+      "expected_coal_tonnes_per_unit": 0.62
+    },
+    "industri_pulp_kertas": {
+      "tier": 2,
+      "name": "Industri Pulp dan Kertas (Pulp & Paper)",
+      "unit": "tonnes_pulp",
+      "cap_intensity_tco2e_per_unit": 0.68,
+      "regulation": "UU HPP No. 7/2021 Tier 2 Expansion & KLHK SRN PPI",
+      "expected_coal_tonnes_per_unit": 0.35
+    },
+    "industri_petrokimia_migas": {
+      "tier": 2,
+      "name": "Industri Petrokimia dan Kilang Migas",
+      "unit": "tonnes_product",
+      "cap_intensity_tco2e_per_unit": 1.25,
+      "regulation": "UU HPP No. 7/2021 Tier 2 Expansion & Kementerian ESDM",
+      "expected_coal_tonnes_per_unit": 0.45
+    },
+    "transportasi_komersial": {
+      "tier": 2,
+      "name": "Transportasi Skala Besar dan Komersial",
+      "unit": "thousand_km",
+      "cap_intensity_tco2e_per_unit": 0.85,
+      "regulation": "UU HPP No. 7/2021 Tier 2 Expansion & Kemenhub MRV",
+      "expected_coal_tonnes_per_unit": 0.0
+    }
+  }
+}

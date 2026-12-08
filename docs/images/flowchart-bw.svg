@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 420" width="1040" height="420" font-family="Inter, Helvetica Neue, Arial, sans-serif">
+  <defs>
+    <marker id="fa" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#111111"/>
+    </marker>
+  </defs>
+
+  <rect width="1040" height="420" fill="#FFFFFF"/>
+
+  <!-- ROW 1 (y center = 72) -->
+  <!-- START (Oval: x=44..148) -->
+  <rect x="44" y="48" width="104" height="48" rx="24" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <text x="96" y="76" text-anchor="middle" fill="#111111" font-size="11" font-weight="700">START</text>
+
+  <!-- Arrow: x=148 -> left edge of parallelogram at y=72 (x=204) -->
+  <line x1="148" y1="72" x2="204" y2="72" stroke="#111111" stroke-width="1.25" marker-end="url(#fa)"/>
+
+  <!-- Upload MRV Files (Parallelogram: top x=212..380, bottom x=196..364 -> mid-left x=204, mid-right x=372) -->
+  <polygon points="212,46 380,46 364,98 196,98" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <text x="288" y="68" text-anchor="middle" fill="#111111" font-size="10.5" font-weight="600">Upload MRV Files</text>
+  <text x="288" y="83" text-anchor="middle" fill="#525252" font-size="9">PDF, CSV, Excel, OCR</text>
+
+  <!-- Arrow: x=372 -> x=420 -->
+  <line x1="372" y1="72" x2="420" y2="72" stroke="#111111" stroke-width="1.25" marker-end="url(#fa)"/>
+
+  <!-- Extract & Classify (Rect: x=420..604) -->
+  <rect x="420" y="46" width="184" height="52" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <text x="512" y="68" text-anchor="middle" fill="#111111" font-size="10.5" font-weight="600">Extract &amp; Classify</text>
+  <text x="512" y="83" text-anchor="middle" fill="#525252" font-size="9">Normalizer + MindSpore</text>
+
+  <!-- Arrow: x=604 -> x=652 -->
+  <line x1="604" y1="72" x2="652" y2="72" stroke="#111111" stroke-width="1.25" marker-end="url(#fa)"/>
+
+  <!-- Verify Linearity & Tax (Rect: x=652..848, center x=750, bottom y=98) -->
+  <rect x="652" y="46" width="196" height="52" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <text x="750" y="68" text-anchor="middle" fill="#111111" font-size="10.5" font-weight="600">Verify Linearity &amp; Tax</text>
+  <text x="750" y="83" text-anchor="middle" fill="#525252" font-size="9">Autoencoder + Cap-Tax Math</text>
+
+  <!-- Arrow: (750, 98) -> (750, 150) -->
+  <line x1="750" y1="98" x2="750" y2="150" stroke="#111111" stroke-width="1.25" marker-end="url(#fa)"/>
+
+  <!-- ROW 2 (y center = 194) -->
+  <!-- Decision 1 (Diamond: top (750,150), right (834,194), bottom (750,238), left (666,194)) -->
+  <polygon points="750,150 834,194 750,238 666,194" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <text x="750" y="190" text-anchor="middle" fill="#111111" font-size="10" font-weight="600">Anomaly or</text>
+  <text x="750" y="204" text-anchor="middle" fill="#111111" font-size="10" font-weight="600">Cap Breach?</text>
+
+  <!-- Yes: (834,194) -> (880,194) -->
+  <line x1="834" y1="194" x2="880" y2="194" stroke="#111111" stroke-width="1.25" marker-end="url(#fa)"/>
+  <text x="857" y="186" text-anchor="middle" fill="#111111" font-size="9.5" font-weight="600">Yes</text>
+
+  <!-- Flag Findings (Rect: x=880..1000, y=166..222) -->
+  <rect x="880" y="166" width="120" height="56" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <text x="940" y="190" text-anchor="middle" fill="#111111" font-size="10" font-weight="600">Flag Findings</text>
+  <text x="940" y="204" text-anchor="middle" fill="#525252" font-size="8.5">Critical / Warning</text>
+
+  <!-- Merge Flag Findings: (940,222) -> (940,272) -> (528,272) -> (528,220) -->
+  <polyline points="940,222 940,272 528,272 528,220" fill="none" stroke="#111111" stroke-width="1.25" marker-end="url(#fa)"/>
+
+  <!-- No: (666,194) -> (604,194) -->
+  <line x1="666" y1="194" x2="604" y2="194" stroke="#111111" stroke-width="1.25" marker-end="url(#fa)"/>
+  <text x="635" y="186" text-anchor="middle" fill="#111111" font-size="9.5" font-weight="600">No</text>
+
+  <!-- Compile Draft PDF (Rect: x=420..604, y=168..220) -->
+  <rect x="420" y="168" width="184" height="52" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <text x="512" y="190" text-anchor="middle" fill="#111111" font-size="10.5" font-weight="600">Compile Draft PDF</text>
+  <text x="512" y="205" text-anchor="middle" fill="#525252" font-size="9">Step 1: Pending Verification</text>
+
+  <!-- Arrow: (420,194) -> (368,194) -->
+  <line x1="420" y1="194" x2="368" y2="194" stroke="#111111" stroke-width="1.25" marker-end="url(#fa)"/>
+
+  <!-- Decision 2 (Diamond: top (288,150), right (368,194), bottom (288,238), left (208,194)) -->
+  <polygon points="288,150 368,194 288,238 208,194" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <text x="288" y="190" text-anchor="middle" fill="#111111" font-size="10" font-weight="600">Officer</text>
+  <text x="288" y="204" text-anchor="middle" fill="#111111" font-size="10" font-weight="600">Approved?</text>
+
+  <!-- No: (288,238) -> (288,318) -->
+  <line x1="288" y1="238" x2="288" y2="318" stroke="#111111" stroke-width="1.25" marker-end="url(#fa)"/>
+  <text x="302" y="278" fill="#111111" font-size="9.5" font-weight="600">No</text>
+
+  <!-- Spatial PDF Revision (Rect: x=196..380, y=318..368) -->
+  <rect x="196" y="318" width="184" height="50" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <text x="288" y="339" text-anchor="middle" fill="#111111" font-size="10.5" font-weight="600">Spatial PDF Revision</text>
+  <text x="288" y="354" text-anchor="middle" fill="#525252" font-size="9">Comment &amp; recompile</text>
+
+  <!-- Revision Loop: (380,343) -> (492,343) -> (492,220) -->
+  <polyline points="380,343 492,343 492,220" fill="none" stroke="#111111" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#fa)"/>
+  <text x="436" y="335" text-anchor="middle" fill="#525252" font-size="9">Revision loop</text>
+
+  <!-- Yes: (208,194) -> (114,194) -> (114,238) -->
+  <polyline points="208,194 114,194 114,238" fill="none" stroke="#111111" stroke-width="1.25" marker-end="url(#fa)"/>
+  <text x="160" y="186" text-anchor="middle" fill="#111111" font-size="9.5" font-weight="600">Yes</text>
+
+  <!-- Verified Report (Parallelogram: top y=238, bottom y=290, center x=114) -->
+  <polygon points="56,238 188,238 172,290 40,290" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <text x="114" y="260" text-anchor="middle" fill="#111111" font-size="10" font-weight="600">Verified Report</text>
+  <text x="114" y="275" text-anchor="middle" fill="#525252" font-size="9">Locked PDF + Ledger</text>
+
+  <!-- Arrow: (114,290) -> (114,326) -->
+  <line x1="114" y1="290" x2="114" y2="326" stroke="#111111" stroke-width="1.25" marker-end="url(#fa)"/>
+
+  <!-- END (Single-border white oval) -->
+  <rect x="62" y="326" width="104" height="46" rx="23" fill="#FFFFFF" stroke="#111111" stroke-width="1.25"/>
+  <text x="114" y="353" text-anchor="middle" fill="#111111" font-size="11" font-weight="700">END</text>
+</svg>

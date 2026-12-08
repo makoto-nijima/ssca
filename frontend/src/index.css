@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: #081014;
+    color: #e2e8f0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bento-card {
+  background: linear-gradient(180deg, rgba(17, 32, 39, 0.92) 0%, rgba(12, 23, 28, 0.96) 100%);
+  border: 1px solid #1D323B;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 8px 24px -12px rgba(0, 0, 0, 0.55);
+}
+
+.bento-card:hover {
+  border-color: #2A4652;
+}
+
+.bento-card-hero {
+  background:
+    radial-gradient(ellipse 85% 65% at 0% 0%, rgba(200, 249, 4, 0.09), transparent 60%),
+    linear-gradient(180deg, rgba(18, 34, 41, 0.96) 0%, rgba(11, 21, 25, 0.98) 100%);
+  border: 1px solid rgba(200, 249, 4, 0.28);
+  box-shadow: inset 0 1px 0 rgba(200, 249, 4, 0.22), 0 12px 32px -12px rgba(0, 0, 0, 0.65);
+}
+
+.glass-dock {
+  background: rgba(14, 26, 31, 0.88);
+  backdrop-filter: blur(14px);
+  border: 1px solid #253D47;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 16px 40px -12px rgba(0, 0, 0, 0.65);
+}
+
+.glass-dock:focus-within {
+  border-color: rgba(200, 249, 4, 0.7);
+  box-shadow: inset 0 1px 0 rgba(200, 249, 4, 0.18), 0 0 0 3px rgba(200, 249, 4, 0.08), 0 16px 40px -12px rgba(0, 0, 0, 0.7);
+}
+
+.ambient-surface {
+  background:
+    radial-gradient(ellipse 70% 40% at 50% -12%, rgba(200, 249, 4, 0.07), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 92% 100%, rgba(56, 189, 248, 0.05), transparent 60%),
+    #081014;
+}
+
+.chat-glossy-bg {
+  background:
+    radial-gradient(ellipse 75% 45% at 50% -10%, rgba(200, 249, 4, 0.09), transparent 65%),
+    radial-gradient(ellipse 60% 45% at 95% 100%, rgba(34, 211, 238, 0.06), transparent 60%),
+    linear-gradient(160deg, #102027 0%, #0B1519 52%, #081014 100%);
+}
+
+.light-mode .chat-glossy-bg {
+  background:
+    radial-gradient(ellipse 75% 45% at 50% -10%, rgba(200, 249, 4, 0.18), transparent 65%),
+    linear-gradient(155deg, #F8FAFC 0%, #EEF3F5 55%, #E2EBEF 100%);
+}
+
+.chat-prose {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+@keyframes highlightPulse {
+  0% { box-shadow: 0 0 0 2px #C8F904, 0 0 22px rgba(200, 249, 4, 0.45); }
+  100% { box-shadow: 0 0 0 0px transparent; }
+}
+
+.message-jump-highlight {
+  animation: highlightPulse 2.4s ease-out;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #27424D transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #27424D;
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(200, 249, 4, 0.7);
+}
+
+.n8n-canvas-grid {
+  background-color: #081014;
+  background-image:
+    radial-gradient(ellipse 65% 55% at 50% 50%, rgba(200, 249, 4, 0.04), transparent 70%),
+    radial-gradient(rgba(200, 249, 4, 0.14) 1px, transparent 1px);
+  background-size: 100% 100%, 22px 22px;
+}
+
+@keyframes lightPulseTravel {
+  0% { stroke-dashoffset: 24; opacity: 0; }
+  12% { opacity: 1; }
+  88% { opacity: 1; }
+  100% { stroke-dashoffset: -100; opacity: 0; }
+}
+
+.edge-light-active {
+  stroke: #C8F904;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 24 200;
+  filter: drop-shadow(0 0 6px rgba(200, 249, 4, 0.9));
+  animation: lightPulseTravel 0.72s linear forwards;
+}
+
+@keyframes nodeBriefGlow {
+  0% { box-shadow: 0 0 0 0 rgba(200, 249, 4, 0); border-color: #27424D; }
+  25% { box-shadow: 0 0 22px 4px rgba(200, 249, 4, 0.65); border-color: #C8F904; }
+  100% { box-shadow: 0 0 0 0 rgba(200, 249, 4, 0); border-color: #27424D; }
+}
+
+.node-glow-active {
+  animation: nodeBriefGlow 0.72s ease-out forwards;
+}
+
+button,
+label[class*="cursor-pointer"],
+a {
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    opacity 180ms ease,
+    box-shadow 180ms ease;
+}
+
+button:active:not(:disabled),
+label[class*="cursor-pointer"]:active {
+  transform: scale(0.97);
+}
+
+@keyframes panelFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.panel-fade-in {
+  animation: panelFadeIn 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}

@@ -1,0 +1,90 @@
+﻿[
+  {
+    "id": "id_uu_hpp_7_2021",
+    "name": "UU No. 7 Tahun 2021 (UU HPP - Pajak Karbon)",
+    "region": "Indonesia",
+    "country": "Indonesia",
+    "regulator": "Kementerian Keuangan RI / DJP",
+    "source_url": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021",
+    "effective_year": 2021,
+    "is_builtin": true,
+    "is_active": true,
+    "field_definitions": [
+      { "key": "scope1_coal_tonnes", "label": "Coal / Fossil Fuel Consumption (Scope 1)", "unit": "tonnes", "required": true },
+      { "key": "idxcarbon_offset_tco2e", "label": "Verified IDXCarbon Offset Credits (PTBAE / SPE-GRK)", "unit": "tCO2e", "required": true }
+    ],
+    "clauses": [
+      { "clause_id": "HPP-13(1)", "text": "Pajak karbon dikenakan atas emisi karbon yang memberikan dampak negatif bagi lingkungan hidup melalui mekanisme cap-and-tax." },
+      { "clause_id": "HPP-13(8)", "text": "Tarif pajak karbon ditetapkan paling rendah Rp30,00 per kilogram CO2e (Rp30.000 per ton CO2e) atas sisa emisi di atas batas yang tidak di-offset." }
+    ]
+  },
+  {
+    "id": "id_perpres_98_2021",
+    "name": "Perpres No. 98 Tahun 2021 (Nilai Ekonomi Karbon & SRN PPI)",
+    "region": "Indonesia",
+    "country": "Indonesia",
+    "regulator": "Pemerintah RI / Kementerian LHK",
+    "source_url": "https://peraturan.bpk.go.id/Details/187122/perpres-no-98-tahun-2021",
+    "effective_year": 2021,
+    "is_builtin": true,
+    "is_active": true,
+    "field_definitions": [
+      { "key": "cems_verified_tco2e", "label": "CEMS / Continuous Emission Monitoring Log", "unit": "tCO2e", "required": true }
+    ],
+    "clauses": [
+      { "clause_id": "NEK-48", "text": "Penyelenggaraan NEK mencakup perdagangan karbon, pembayaran berbasis kinerja, dan pungutan atas karbon yang tercatat pada SRN PPI." }
+    ]
+  },
+  {
+    "id": "id_permen_lhk_21_2022",
+    "name": "Permen LHK No. 21 Tahun 2022 (Tata Laksana NEK, MRV & SPE-GRK)",
+    "region": "Indonesia",
+    "country": "Indonesia",
+    "regulator": "Kementerian Lingkungan Hidup dan Kehutanan (KLHK)",
+    "source_url": "https://srn.menlhk.go.id/",
+    "effective_year": 2022,
+    "is_builtin": true,
+    "is_active": true,
+    "field_definitions": [
+      { "key": "lab_calorific_ncv_gj_t", "label": "Lab Calorific Value Certificate (NCV / GCV)", "unit": "GJ/tonne", "required": true }
+    ],
+    "clauses": [
+      { "clause_id": "LHK21-MRV", "text": "Setiap aksi mitigasi dan laporan emisi wajib melalui Pengukuran, Pelaporan, dan Verifikasi (MRV) serta registrasi SRN PPI untuk mencegah double counting." }
+    ]
+  },
+  {
+    "id": "id_permen_esdm_16_2022",
+    "name": "Permen ESDM No. 16/2022 & Kepmen 14.K/2023 (PTBAE-PU & APPLE-Gatrik)",
+    "region": "Indonesia",
+    "country": "Indonesia",
+    "regulator": "Kementerian ESDM (Ditjen Ketenagalistrikan)",
+    "source_url": "https://applegatrik.esdm.go.id/",
+    "effective_year": 2022,
+    "is_builtin": true,
+    "is_active": true,
+    "field_definitions": [
+      { "key": "power_output_mwh", "label": "Gross Power Generation / Production Output (APPLE-Gatrik)", "unit": "MWh", "required": true },
+      { "key": "ptbae_pu_cap_tco2e", "label": "Assigned PTBAE-PU Emission Cap Allocation", "unit": "tCO2e", "required": true }
+    ],
+    "clauses": [
+      { "clause_id": "ESDM16-PTBAE", "text": "PLTU batubara wajib melaporkan emisi melalui APPLE-Gatrik dan mematuhi batas atas emisi PTBAE-PU (0.911 - 1.297 tCO2e/MWh sesuai kapasitas)." }
+    ]
+  },
+  {
+    "id": "id_pojk_14_2023_idxcarbon",
+    "name": "POJK No. 14 Tahun 2023 (Perdagangan Karbon IDXCarbon)",
+    "region": "Indonesia",
+    "country": "Indonesia",
+    "regulator": "Otoritas Jasa Keuangan (OJK) / IDXCarbon (BEI)",
+    "source_url": "https://www.idxcarbon.co.id/",
+    "effective_year": 2023,
+    "is_builtin": true,
+    "is_active": true,
+    "field_definitions": [
+      { "key": "scope2_grid_mwh", "label": "Purchased Grid Electricity (Scope 2 ESDM Factor)", "unit": "MWh", "required": false }
+    ],
+    "clauses": [
+      { "clause_id": "POJK14-IDX", "text": "Unit karbon (PTBAE-PU dan SPE-GRK) yang diperdagangkan melalui Bursa Karbon IDXCarbon wajib terdaftar di SRN PPI untuk penyelesaian defisit emisi." }
+    ]
+  }
+]

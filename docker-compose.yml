@@ -1,0 +1,25 @@
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: ssca-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: ssca
+    volumes:
+      - ssca_mongo_data:/data/db
+
+  redis:
+    image: valkey/valkey:8.0-alpine
+    container_name: ssca-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    command: valkey-server --appendonly yes
+    volumes:
+      - ssca_redis_data:/data
+
+volumes:
+  ssca_mongo_data:
+  ssca_redis_data:

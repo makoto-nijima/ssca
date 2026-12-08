@@ -1,0 +1,13 @@
+{
+  "doc_classifier": {
+    "accuracy": 1.0,
+    "final_loss": 0.0
+  },
+  "anomaly_detector": {
+    "final_mse": 0.00535,
+    "p95_threshold": 0.011505
+  },
+  "readiness_scorer": {
+    "final_mse": 4e-05
+  }
+}
